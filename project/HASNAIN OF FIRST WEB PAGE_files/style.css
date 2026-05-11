@@ -1,0 +1,281 @@
+body {
+    box-sizing: border-box;
+    font-size: 15px;
+    line-height: 1.5;
+    font-family: Verdana, sans-serif;
+}
+
+
+
+.navbar {
+    display: flex;
+    justify-content: end;
+    background-color: aliceblue;
+    padding: 20px;
+    width: 100%;
+    gap: 30px;
+    position: relative;
+    position: sticky;
+    box-sizing: inherit;
+}
+
+.box {
+    display: flex;
+    justify-content: center;
+    margin-right: 850px;
+
+}
+
+.main {
+    margin-top: 50px;
+    margin-left: 89px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-bottom: 150px;
+    box-sizing: inherit;
+
+}
+
+.main2 {
+    margin-right: 300px;
+    margin-left: 20%;
+    height: 600px;
+}
+
+
+body {
+    font-family: "Times New Roman", Georgia, Serif;
+}
+
+.box1 {
+
+    margin-right: 200px;
+}
+
+.h1 {
+    white-space: nowrap;
+    letter-spacing: 14px;
+    font-weight: 300
+}
+
+.box3 {
+    display: flex;
+    justify-content: center;
+    letter-spacing: 20%;
+}
+
+.box5 {
+    background-color: lightgrey;
+}
+
+.main3 {
+    line-height: 2;
+}
+
+.main6 {
+    margin-top: 60px;
+    margin-left: 200px;
+    letter-spacing: 5px;
+    font-family: "Playfair Display";
+    font-weight: 400;
+    opacity: 20px;
+    box-sizing: inherit;
+}
+
+.box6 {
+    margin-left: 100px;
+}
+
+.letter {
+    letter-spacing: 5px;
+    font-family: "Playfair Display";
+    font-weight: 300;
+    margin: 10px 0;
+    font-size: 20px;
+    box-sizing: inherit;
+}
+
+.open {
+    letter-spacing: 5px;
+    font-family: "Playfair Display";
+    font-weight: 400;
+    box-sizing: inherit;
+}
+
+.waffle {
+    letter-spacing: 5px;
+    font-family: "Playfair Display";
+    font-weight: 300;
+    box-sizing: inherit;
+
+}
+
+.eggs {
+    letter-spacing: 5px;
+    font-family: "Playfair Display";
+    font-weight: 300;
+    box-sizing: inherit;
+}
+
+.berry {
+    letter-spacing: 5px;
+    font-family: "Playfair Display";
+    font-weight: 300;
+
+}
+
+.and {
+    color: #757575;
+}
+
+.honey {
+    color: #757575;
+}
+
+.flour {
+    color: #757575;
+}
+
+.red {
+    color: #757575;
+}
+
+.head {
+    color: #757575;
+}
+
+.paid {
+    display: flex;
+    padding-top: 100px;
+    justify-content: center;
+    display: grid;
+}
+
+.post {
+    display: flex;
+    align-items: center;
+    white-space: no-wrap;
+    padding-top: 100px;
+    margin-right: 40px;
+    box-sizing: inherit;
+}
+
+.post2 {
+    margin-top: 150px;
+}
+
+
+#main {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 250px;
+}
+
+.offer {
+    color: #607d8b
+}
+
+.event {
+    padding-top: 64px;
+    padding-bottom: 64px;
+    margin-left: 100px;
+    line-height: 2;
+    box-sizing: inherit;
+}
+
+.type {
+    padding: 8px;
+    display: block;
+    border: none;
+    border-bottom: 1px solid #ccc;
+    width: 100%;
+    padding-bottom: 16px;
+    padding-top: 16px;
+    box-sizing: inherit;
+    font-family: 'Times New Roman', Times, serif
+
+}
+
+.num {
+    padding: 10px;
+    width: 100%;
+    border: none;
+    border-bottom: 1px solid #ccc;
+    display: block;
+    padding-bottom: 16px;
+    padding-top: 16px;
+    box-sizing: inherit;
+    font-family: 'Times New Roman', Times, serif
+
+}
+
+.date {
+    width: 100%;
+    border: none;
+    border-bottom: 1px solid #ccc;
+    padding-top: 16px;
+    padding-bottom: 16px;
+    box-sizing: inherit;
+    font-family: 'Times New Roman', Times, serif
+
+}
+
+*,
+*:before,
+*:after {
+    box-sizing: inherit;
+}
+
+a {
+    text-decoration: none;
+}
+
+.message {
+    width: 100%;
+    border: none;
+    border-bottom: 1px solid #ccc;
+    line-height: 2;
+    padding-bottom: 16px;
+    padding-top: 16px;
+    box-sizing: inherit;
+    font-family: 'Times New Roman', Times, serif
+
+}
+
+button:hover {
+    color: #333;
+    background-color: lightgray;
+
+}
+
+button {
+    padding: 16px 16px;
+    border: none;
+    margin-top: 16px;
+    margin-bottom: 16px;
+    white-space: no-wrap;
+    font-family: 'Times New Roman', Times, serif
+}
+
+.footer {
+    color:#000 ;
+    background-color:#f1f1f1 ;
+    padding-top: 32px;
+    padding-bottom: 32px;
+    text-align: center;
+    font-size: 15px;
+    line-height: 2;
+    height: 100%;
+    
+}
+.w3:hover:hover {
+
+    color: green;
+}
+.w3 {
+    color: #000;
+    text-decoration: underline;
+    
+}
